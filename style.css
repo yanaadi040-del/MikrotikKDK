@@ -1,0 +1,76 @@
+/* Import font dasar */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+}
+
+.card h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.data-pair {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.data-pair span {
+    color: #555;
+}
+
+.data-pair strong {
+    font-weight: 700;
+    color: #007bff; /* Biru */
+}
+
+/* Untuk status loading */
+.loading {
+    color: #999 !important;
+}
+
+/* Daftar interface */
+#interface-list {
+    list-style-type: none;
+    padding-left: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#interface-list li {
+    padding: 8px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+#interface-list li:last-child {
+    border-bottom: none;
+}

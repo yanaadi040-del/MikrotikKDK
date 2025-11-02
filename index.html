@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard MikroTik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard Monitoring MikroTik</h1>
+    </header>
+
+    <main class="dashboard-grid">
+        
+        <div class="card" id="card-resources">
+            <h3>System Resources</h3>
+            <div class="data-pair">
+                <span>CPU Load:</span>
+                <strong id="cpu-load">Loading...</strong>
+            </div>
+            <div class="data-pair">
+                <span>Free Memory:</span>
+                <strong id="free-memory">Loading...</strong>
+            </div>
+            <div class="data-pair">
+                <span>Uptime:</span>
+                <strong id="uptime">Loading...</strong>
+            </div>
+            <div class="data-pair">
+                <span>Board Name:</span>
+                <strong id="board-name">Loading...</strong>
+            </div>
+        </div>
+
+        <div class="card" id="card-interfaces">
+            <h3>Interfaces</h3>
+            <ul id="interface-list">
+                <li>Loading...</li>
+            </ul>
+        </div>
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
